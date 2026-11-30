@@ -5,7 +5,8 @@
 We predict Hyderabad apartment asking prices using property details, locality and neighbourhood development measurements. The main model is Gradient Boosting trained on log price. We test whether Urban Development Index (UDI) and Urban Growth Index (UGI) improve predictions beyond property features and locality names.
 
 - [GitHub repository](https://github.com/HarshithCheg/25-Hyderabad-house-PricePrediction)
-- [Demonstration video folder](https://drive.google.com/drive/folders/1zreqfqpJ9pQNRGwSJcodHZH-cv_E8SIK?usp=sharing) — the video will be uploaded here.
+- [Demonstration video folder](https://drive.google.com/drive/folders/1zreqfqpJ9pQNRGwSJcodHZH-cv_E8SIK?usp=sharing)
+- [Demonstration Video Youtube](https://youtu.be/HC49ge2qwTw)
 - [Final report](documents/Final_Report.pdf)
 
 ## Team

@@ -1,0 +1,74 @@
+REFERENCES: FILE GUIDE
+
+REQUIRED BY NOTEBOOK 01 — keep these exact filenames at this level:
+- Replacement_Dataset_Provenance.json: dataset version, source links and expected raw-CSV hash.
+- Geodata_Downloads.json: source download URLs and expected geographic archive hashes.
+
+CITATION AND LICENCE DOCUMENTATION — keep with the submission:
+- Sources.txt: this guide, the bibliography and data-licence information.
+- 99acres_Licence_Notice.txt: original property-data attribution and publisher-declared licence.
+- papers/An_et_al_2025_Housing_Price_Appraisal.pdf: the primary research paper used in this project.
+
+SUPPORTING DOCUMENTATION — useful for checking sources, not needed to execute the notebooks:
+- papers/Deppner_Cajias_2022_Spatial_Validation.pdf: supporting paper on geographic validation.
+- 99acres_Kaggle_Metadata.json: saved publisher metadata, including source and licence information.
+- codebooks/: original category lookup tables, including age, furnishing, direction and amenities. The notebook contains the decoding rules; it does not read these files at runtime.
+
+The team's own final report is documents/Final_Report.pdf. The PDFs under papers/ are published reference studies, not the team's report.
+
+PAPER COPIES AND ATTRIBUTION
+Both paper PDFs are unchanged copies. Each article declares Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/). Original author, publisher and licence notices remain inside each PDF.
+
+1. Primary paper:
+An, S., Song, Y., Jang, H., and Ahn, K. (2025). Toward transparent and accurate housing price appraisal: Hedonic price models versus machine learning algorithms. Financial Innovation, 11, 141.
+DOI: https://doi.org/10.1186/s40854-025-00874-w
+Local copy: papers/An_et_al_2025_Housing_Price_Appraisal.pdf
+Used for the log-price target, model/feature comparisons, statistical analysis and SHAP interpretation. Its Busan transaction data and scores are not reproduced by our Hyderabad study.
+
+2. Supporting paper:
+Deppner, J., and Cajias, M. (2024; online 2022). Accounting for Spatial Autocorrelation in Algorithm-Driven Hedonic Models: A Spatial Cross-Validation Approach. Journal of Real Estate Finance and Economics, 68, 235-273.
+DOI: https://doi.org/10.1007/s11146-022-09915-y
+Local copy: papers/Deppner_Cajias_2022_Spatial_Validation.pdf
+Used to motivate locality-aware validation. Our locality-exclusive folds approximate geographic separation; they do not reproduce the paper's exact spatial blocking.
+
+------------------------------------------------------------
+OTHER SOURCES AND DATA NOTICES
+------------------------------------------------------------
+
+Property data
+
+3. Verma, A. R. (2023). Indian Real Estate – 99acres.com, version 2. Kaggle dataset (https://www.kaggle.com/datasets/arvanshul/gurgaon-real-estate-99acres-com).
+4. Verma, A. R. 99acres-scrape collection repository (https://github.com/arv-anshul/99acres-scrape). Original listing portal: 99acres (https://www.99acres.com/).
+
+Replacement_Dataset_Provenance.json records the source URLs, version and SHA256 hashes. The codebooks/99acres_Facet_*.csv files preserve the publisher's category codebooks. 99acres_Kaggle_Metadata.json preserves publisher metadata; descriptions of the broader collection may mention fields absent from the Hyderabad file.
+
+Geographic data
+
+5. European Commission, Joint Research Centre. GHS-BUILT-S R2023A (https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php), built-up surface grid.
+6. European Commission, Joint Research Centre. GHS-POP R2023A (https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php), population grid.
+7. European Commission JRC (2023). GHSL Data Package 2023 (https://publications.jrc.ec.europa.eu/repository/handle/JRC133256), technical documentation.
+8. GeoNames India gazetteer (https://download.geonames.org/export/dump/IN.zip) and format/licence documentation (https://download.geonames.org/export/dump/readme.txt).
+9. OpenStreetMap contributors (https://www.openstreetmap.org/copyright) and Nominatim usage policy (https://operations.osmfoundation.org/policies/nominatim/). Locality source URLs are preserved in data/Locality_Coordinates.csv.
+
+Software and course format
+
+10. Scikit-learn: GradientBoostingRegressor (https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.GradientBoostingRegressor.html), TransformedTargetRegressor (https://scikit-learn.org/stable/modules/generated/sklearn.compose.TransformedTargetRegressor.html), GroupKFold (https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GroupKFold.html).
+11. SHAP (https://shap.readthedocs.io/), Rasterio (https://rasterio.readthedocs.io/), PyProj (https://pyproj4.github.io/pyproj/), Shapely (https://shapely.readthedocs.io/), and the open-source scientific Python libraries listed in requirements.txt.
+12. Goyal, N. (2026). CS5113 Essentials of Data Science, Lecture 6: Project Guidelines, Mahindra University. The final report follows the supplied section order: Abstract, Introduction, Prior related work, Dataset, Methodology/Model, Experiments, Results, Analysis & Conclusion, Demo/System.
+
+Data licences and modification notices
+
+| Source | Licence / reuse information | Attribution |
+|---|---|---|
+| Verma's 99acres collection, v2 | Publisher-declared Community Data License Agreement – Sharing 1.0 (https://cdla.dev/sharing-1-0/) | Anshul Raj Verma; original portal 99acres |
+| GeoNames | CC BY 4.0 and source documentation (https://download.geonames.org/export/dump/readme.txt) | GeoNames |
+| OpenStreetMap locality data | ODbL and attribution information (https://www.openstreetmap.org/copyright) | © OpenStreetMap contributors |
+| GHSL built-up and population estimates | JRC technical documentation and reuse information (https://publications.jrc.ec.europa.eu/repository/handle/JRC133256) | European Commission, Joint Research Centre, GHSL R2023A |
+
+The property publisher's declared licence is retained in 99acres_Licence_Notice.txt and 99acres_Kaggle_Metadata.json. The collector's software licence is separate from the data licence.
+
+data/Hyderabad_99acres_Raw.csv is unchanged from the published Hyderabad member. CSVikings, Team 25 modified the source to produce Hyderabad_99acres_Clean.csv and Hyderabad_Enriched.csv: records were filtered and deduplicated, units converted, categories decoded, explicit bathroom counts extracted, and geographic measurements joined. Property-source data and those modifications are distributed under CDLA-Sharing 1.0, with the original attribution preserved. The link above provides the unmodified agreement text.
+
+Coordinate caches, source URLs and GHSL manifests preserve attribution for the geographic inputs. Derived circles, aggregated measurements and descriptive indices were calculated by this project. The underlying geographic sources retain their respective notices.
+
+This notice does not independently verify the quoted prices or turn asking prices into registered transactions.

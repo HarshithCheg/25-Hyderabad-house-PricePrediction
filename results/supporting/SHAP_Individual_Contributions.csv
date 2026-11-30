@@ -1,0 +1,133 @@
+Encoded_Feature,SHAP_log_price
+numeric__area_sqft,-0.26611284672761043
+numeric__bedrooms,-0.00044770478031273575
+numeric__Bathrooms_From_Text,-0.003289853512386084
+numeric__Floor_Number,-0.005564535394024424
+numeric__Total_Floors,-0.0246015294899778
+numeric__Floor_Fraction,-0.005371008541704201
+numeric__Listing_Day,0.009002415141268637
+numeric__Has_Pool,-0.0031237713070502026
+numeric__Has_Power_Backup,-0.0021349847171198274
+numeric__Has_Park,-0.0001968426327726134
+numeric__Has_Security,5.703013275550675e-06
+numeric__Has_Gym,4.241228315241719e-05
+numeric__Has_Lift,0.0007601377613095082
+numeric__Has_Intercom,0.002654884728654806
+numeric__Has_Water_Storage,-0.0033017353063931115
+numeric__Amenity_Information_Available,-0.00033794104376971867
+numeric__UDI,-0.26899811325121087
+numeric__UGI,-0.00041079602493636526
+numeric__missingindicator_Bathrooms_From_Text,-0.0012440081204529922
+numeric__missingindicator_Floor_Number,0.0
+numeric__missingindicator_Floor_Fraction,0.0
+numeric__missingindicator_Has_Pool,-0.00048575625585975206
+numeric__missingindicator_Has_Power_Backup,0.0
+numeric__missingindicator_Has_Park,0.0
+numeric__missingindicator_Has_Security,-0.005337093192920422
+numeric__missingindicator_Has_Gym,0.0
+numeric__missingindicator_Has_Lift,0.0
+numeric__missingindicator_Has_Intercom,0.0
+numeric__missingindicator_Has_Water_Storage,0.0
+categorical__Age_Band_0-1 years,0.0
+categorical__Age_Band_1-5 years,-0.011428784542779947
+categorical__Age_Band_10+ years,0.0002524057441568559
+categorical__Age_Band_5-10 years,1.7616658275073836e-05
+categorical__Age_Band_Under construction,-0.020123426499295882
+categorical__Furnishing_Furnished,-0.001496537487316492
+categorical__Furnishing_Semifurnished,-0.0007791399787873875
+categorical__Furnishing_Unfurnished,0.013433348052231935
+categorical__Furnishing_Unknown,-0.0005933603207202848
+categorical__Facing_East,-7.813238775401103e-06
+categorical__Facing_North,0.0
+categorical__Facing_North-East,0.0
+categorical__Facing_North-West,0.0
+categorical__Facing_South,0.0
+categorical__Facing_South-East,0.0
+categorical__Facing_South-West,0.0
+categorical__Facing_Unknown,0.02132605580023368
+categorical__Facing_West,-0.0011711406398128882
+categorical__Floor_Kind_Basement,0.0
+categorical__Floor_Kind_Ground,-8.518756413794291e-05
+categorical__Floor_Kind_Lower ground,0.0
+categorical__Floor_Kind_Numbered,0.0
+categorical__Construction_Status_Ready to move,-0.02201580299540023
+categorical__Construction_Status_Under construction,-0.03469414694910773
+categorical__Sale_Status_New booking,0.0
+categorical__Sale_Status_Resale,0.0
+categorical__Sale_Status_Unknown,0.0
+categorical__Seller_Type_Builder,-0.002794231409853253
+categorical__Seller_Type_Dealer,0.0
+categorical__Seller_Type_Owner,0.0
+categorical__Listing_Month_1,0.0
+categorical__Listing_Month_2,0.0
+categorical__Listing_Month_3,0.0
+categorical__Listing_Month_4,0.0
+categorical__Listing_Month_5,0.0
+categorical__Listing_Month_6,0.0
+categorical__Listing_Month_7,6.503797302089364e-05
+categorical__Listing_Month_8,3.0754936631859526e-05
+categorical__Listing_Month_9,5.3622624881848844e-05
+categorical__Listing_Month_10,0.0
+categorical__Listing_Month_11,0.0
+categorical__Listing_Month_12,7.65603109040127e-05
+categorical__Source_Verification_Flag_N,0.0005079995617508898
+categorical__Source_Verification_Flag_Y,0.0005410308816146171
+categorical__Location_alwal,0.0
+categorical__Location_aminpur,0.0
+categorical__Location_attapur,0.0
+categorical__Location_bairagiguda,0.0
+categorical__Location_bandlaguda jagir,0.0004726371401874701
+categorical__Location_banjara hills,-0.0005989150303145918
+categorical__Location_beeramguda,0.0
+categorical__Location_bhanur,0.0
+categorical__Location_chandanagar,0.001084274216284608
+categorical__Location_chintalkunta,0.0
+categorical__Location_chitkul,0.0
+categorical__Location_dammaiguda,0.0
+categorical__Location_dundigal,0.0
+categorical__Location_financial district,-4.176790276314909e-05
+categorical__Location_gachibowli,0.0
+categorical__Location_gandimaisamma,0.002054830388309279
+categorical__Location_ghatkesar,0.00013322105255696927
+categorical__Location_hafeezpet,0.0
+categorical__Location_hyderabad,0.0
+categorical__Location_isnapur,0.0
+categorical__Location_jubilee hills,-0.0014922287267317518
+categorical__Location_kapra,0.0
+categorical__Location_khajaguda,-0.002713619766711628
+categorical__Location_kismatpur,0.0
+categorical__Location_koheda,0.0
+categorical__Location_kokapet,-0.0010236750999673759
+categorical__Location_kollur,0.0
+categorical__Location_kondapur,-0.02000470503921508
+categorical__Location_kothaguda,0.0
+categorical__Location_kukatpally,0.0
+categorical__Location_lb nagar,0.00014486132376820344
+categorical__Location_madhapur,-0.0018469242736806946
+categorical__Location_malkajgiri,0.00034807918315515944
+categorical__Location_mallampet,0.0010347162704868686
+categorical__Location_medchal,0.0
+categorical__Location_miyapur,0.0
+categorical__Location_mokila,0.0
+categorical__Location_nagaram,0.0
+categorical__Location_nallagandla,1.867902247869771e-05
+categorical__Location_nanakramguda,-0.0013766483626055591
+categorical__Location_narayanguda,0.0
+categorical__Location_narsingi,0.0
+categorical__Location_nizampet,0.0
+categorical__Location_osman nagar,0.0
+categorical__Location_panjagutta,0.0
+categorical__Location_patancheru,0.010278077572498809
+categorical__Location_ramachandrapuram,0.0
+categorical__Location_safilguda,0.0
+categorical__Location_saidabad,0.0
+categorical__Location_sainikpuri,0.0
+categorical__Location_shaikpet,-0.00042723336154546377
+categorical__Location_somajiguda,0.0
+categorical__Location_suraram,0.0
+categorical__Location_tarnaka,0.0
+categorical__Location_tolichowki,0.0
+categorical__Location_tukkuguda,0.0
+categorical__Location_uppal,0.00011156635577135268
+categorical__Location_velimela,0.0002553424616303716
+categorical__Location_yapral,0.0006655499378644362

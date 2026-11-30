@@ -1,0 +1,61 @@
+Column,Unit_or_type,Description
+Source_ID,Identifier,"Original listing ID; used for tracking, not prediction."
+Source_Property_ID,Identifier,Source property identifier; not a predictor.
+Location,Text,Normalized source locality label; categorical predictor.
+Source_Locality_ID,Identifier,Original locality ID; retained for tracking.
+City,Text,Source city label.
+Price_INR,INR,"Advertised price; target metadata, never an input."
+price_lakh,INR lakh,Prediction target: Price_INR / 100000.
+area_sqft,Square feet,Single area parsed from source AREA text explicitly labelled sq.ft.
+bedrooms,Count,Source bedroom count.
+Listing_Date,YYYY-MM-DD,Posting date converted to Asia/Kolkata.
+Listing_Day,Days,Days since 2020-01-01; predictor derived from posting date.
+Listing_Month,Month category,"Posting month, encoded categorically."
+Source_Latitude,Degrees,Advertised coordinate retained for inspection; not used for GHSL extraction.
+Source_Longitude,Degrees,Advertised coordinate retained for inspection; not used for GHSL extraction.
+Building_ID,Identifier,"Source building code, used only in profile grouping."
+Source_Verification_Flag,Category,Original portal tag; not independent verification by the team.
+Seller_Type,Category,Source seller class.
+Age_Band,Category,Decoded AGE band or construction status; not exact years.
+Furnishing,Category,"Furnished, Unfurnished, Semifurnished or Unknown."
+Facing,Category,Decoded direction or Unknown.
+Construction_Status,Category,"Ready to move, Under construction or Unknown, from source tags."
+Sale_Status,Category,"Resale, New booking or Unknown, from source tags."
+Floor_Number,Count,Numeric floor; G is zero. Inconsistent values above Total_Floors are missing.
+Floor_Kind,Category,"Ground, Basement, Lower ground, Numbered or Unknown."
+Total_Floors,Count,Positive reported floor count; otherwise missing.
+Floor_Fraction,Ratio,Floor_Number / Total_Floors.
+Bathrooms_From_Text,Count,Explicit unambiguous count extracted from DESCRIPTION; otherwise missing.
+Has_Pool,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Power_Backup,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Park,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Security,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Gym,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Lift,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Intercom,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Has_Water_Storage,0/1 or missing,Recorded amenity presence; missing when source amenity information is unavailable.
+Amenity_Information_Available,0/1,1 when the source amenity code list can be parsed.
+Property_Group,Grouping key,Locality/building/area/bedroom/floor profile used to avoid split overlap; not a predictor.
+Latitude,Degrees,Supported locality-centre latitude; not the exact apartment location.
+Longitude,Degrees,Supported locality-centre longitude.
+Buffer_Radius_km,km,"Neighbourhood extraction radius, 1 km."
+Buffer_Area_km2,km²,"Projected polygon area, approximately 3.14 km²."
+Data_Source,Text,Geographic dataset and resolution description.
+Match_Status,Category,matched_exact_place for supported extraction; missing on unmatched housing rows.
+Builtup_Surface_m2_2010,m²,Area-weighted sum of GHSL built-up surface for 2010.
+Builtup_Percent_2010,Percent,100 × built-up surface / buffer area for 2010.
+Builtup_Surface_m2_2015,m²,Area-weighted sum of GHSL built-up surface for 2015.
+Builtup_Percent_2015,Percent,100 × built-up surface / buffer area for 2015.
+Builtup_Surface_m2_2020,m²,Area-weighted sum of GHSL built-up surface for 2020.
+Builtup_Percent_2020,Percent,100 × built-up surface / buffer area for 2020.
+Population_Total_2010,People,Area-weighted sum of GHSL population estimates for 2010.
+Population_Density_2010,People/km²,Population total / buffer area in km² for 2010.
+Population_Total_2015,People,Area-weighted sum of GHSL population estimates for 2015.
+Population_Density_2015,People/km²,Population total / buffer area in km² for 2015.
+Population_Total_2020,People,Area-weighted sum of GHSL population estimates for 2020.
+Population_Density_2020,People/km²,Population total / buffer area in km² for 2020.
+Builtup_Growth_pp,Percentage points,Builtup_Percent_2020 minus Builtup_Percent_2015.
+Population_Growth_per_km2,People/km²,Population_Density_2020 minus Population_Density_2015.
+UDI_descriptive_full_sample,Relative index,Full-sample descriptive development index; excluded from predictive inputs.
+UGI_descriptive_full_sample,Relative index,Full-sample descriptive growth index; excluded from predictive inputs.
+_merge,Category,both = geographic match; left_only = unmatched listing.

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2010_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "e68478b33eb5b541a77e43ee796bd9aeaa187454480210b3781f9f1ef4b5f67d"
+  },
+  {
+    "file": "GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2015_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "a4c585d4f2ddde84018567baed785f65412fd8ebbdef4b653f435013c03f4c12"
+  },
+  {
+    "file": "GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_BUILT_S_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "a0f48a9feb806f2662c73ff365ef4f790a4792cb77a2a0489ccf76fae1f1eac1"
+  },
+  {
+    "file": "GHS_POP_E2010_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2010_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2010_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "af25fb01342622d2706a7a6e565e4d32170400a52ddbf24cfd52220b74506de2"
+  },
+  {
+    "file": "GHS_POP_E2015_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2015_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2015_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "b03dc2fed18e751633530b0736d75bd3c13f2f01abdaa994fd14587fe7c83c2e"
+  },
+  {
+    "file": "GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2020_GLOBE_R2023A_54009_100/V1-0/tiles/GHS_POP_E2020_GLOBE_R2023A_54009_100_V1_0_R7_C26.zip",
+    "sha256": "2c588097d15c3efe1bb2d37d86edfbb2890aac9f06a5a5ce67fb2bab68a2c597"
+  },
+  {
+    "file": "GeoNames_IN.zip",
+    "url": "https://download.geonames.org/export/dump/IN.zip",
+    "sha256": "b6c670d896abe85fa2ad1b4f0b0042593d12a6a8263d099859f7d5a482861f99"
+  }
+]

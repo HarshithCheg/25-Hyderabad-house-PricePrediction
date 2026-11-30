@@ -1,0 +1,28 @@
+{
+  "dataset": "Indian Real Estate - 99acres.com",
+  "creator": "Anshul Raj Verma (arvanshul / arv-anshul)",
+  "source_page": "https://www.kaggle.com/datasets/arvanshul/gurgaon-real-estate-99acres-com",
+  "version": 2,
+  "source_archive_url": "https://www.kaggle.com/api/v1/datasets/download/arvanshul/gurgaon-real-estate-99acres-com?datasetVersionNumber=2",
+  "collector_repository": "https://github.com/arv-anshul/99acres-scrape",
+  "upstream_portal": "https://www.99acres.com/",
+  "license": "Community Data License Agreement - Sharing - Version 1.0",
+  "publication_timestamp": "2023-10-27T07:47:03.307Z",
+  "raw_hyderabad_sha256": "9e81698322606c86b4a23e41ace5deecff5e5ed94dc768e9e5e371a2bc48898a",
+  "archive_sha256": "332a2730f209192e30f133055df34a83d4e26d16a15ca1eed40569d09feb07e5",
+  "upstream_provider_identified": true,
+  "collector_code_and_dataset_cross_linked": true,
+  "individual_prices_independently_verified": false,
+  "row_listing_urls_present": false,
+  "listing_source_identifiers_present": true,
+  "sale_transactions_verified": false,
+  "caveats": [
+    "Advertised asking prices are not registered transaction prices.",
+    "The Hyderabad snapshot lacks some fields described for the broader collection.",
+    "AGE is a coded age band or construction status, not exact years.",
+    "MIN_AREA_SQFT/MAX_AREA_SQFT correspond to square metres; explicit sq.ft. AREA text is used.",
+    "Physical condition and exact construction year are unavailable.",
+    "Posting timestamps do not establish a complete price-change history.",
+    "Original listing IDs are retained, but individual listing URLs are absent."
+  ]
+}

@@ -1,0 +1,2168 @@
+{
+  "puppalaguda": {
+    "query": "q=puppalaguda%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248869742,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 226709026,
+        "lat": "17.3999951",
+        "lon": "78.3861689",
+        "category": "landuse",
+        "type": "residential",
+        "place_rank": 24,
+        "importance": 0.08005369878690773,
+        "addresstype": "residential",
+        "name": "Puppalaguda village",
+        "display_name": "Puppalaguda village, Manikonda, Ibrahim Bagh, Hyderabad, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "residential": "Puppalaguda village",
+          "suburb": "Manikonda",
+          "village": "Ibrahim Bagh",
+          "city": "Hyderabad",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3992098",
+          "17.4017260",
+          "78.3837745",
+          "78.3882478"
+        ]
+      },
+      {
+        "place_id": 429682820,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1565091620,
+        "lat": "17.3967169",
+        "lon": "78.3717233",
+        "category": "landuse",
+        "type": "residential",
+        "place_rank": 24,
+        "importance": 0.08005369878690773,
+        "addresstype": "residential",
+        "name": "Mamatha Nivas Apartments",
+        "display_name": "Mamatha Nivas Apartments, Mr. Rajinikanth Komakula.  S/o. Sri lingamurthy Komakula \u200b# Pt No 404, 4th Floor,  Mamatha Nivas, (Kyettaian Gouda Nilayam),  Begonia Homes Opposite Lane, \u200bVil : Alkapur Township,  Post : Puppalaguda,  Sub District : Manikonda,  District : Hyderabad,  Sta, Narsingi, Ibrahim Bagh, Hyderabad, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "residential": "Mamatha Nivas Apartments",
+          "house_number": "Mr. Rajinikanth Komakula.  S/o. Sri lingamurthy Komakula \u200b# Pt No 404, 4th Floor,  Mamatha Nivas, (Kyettaian Gouda Nilayam),  Begonia Homes Opposite Lane, \u200bVil : Alkapur Township,  Post : Puppalaguda,  Sub District : Manikonda,  District : Hyderabad,  Sta",
+          "suburb": "Narsingi",
+          "village": "Ibrahim Bagh",
+          "city": "Hyderabad",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3966219",
+          "17.3968100",
+          "78.3716286",
+          "78.3718177"
+        ]
+      },
+      {
+        "place_id": 249200861,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 334714137,
+        "lat": "17.4049058",
+        "lon": "78.3772371",
+        "category": "highway",
+        "type": "residential",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "residential",
+        "name": "Puppalaguda - Manikonda",
+        "display_name": "Puppalaguda - Manikonda, Secretariat Employees Colony, Manikonda, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "road": "Puppalaguda - Manikonda",
+          "neighbourhood": "Secretariat Employees Colony",
+          "suburb": "Manikonda",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4035011",
+          "17.4062024",
+          "78.3763737",
+          "78.3775553"
+        ]
+      },
+      {
+        "place_id": 248869501,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1209255094,
+        "lat": "17.4024196",
+        "lon": "78.3806063",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "tertiary",
+        "name": "Puppalaguda - Narsingi Road",
+        "display_name": "Puppalaguda - Narsingi Road, Secretariat Employees Colony, Manikonda, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "road": "Puppalaguda - Narsingi Road",
+          "neighbourhood": "Secretariat Employees Colony",
+          "suburb": "Manikonda",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4023089",
+          "17.4025457",
+          "78.3792840",
+          "78.3819295"
+        ]
+      },
+      {
+        "place_id": 249128577,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 771939544,
+        "lat": "17.4015589",
+        "lon": "78.3855725",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.053387032120241054,
+        "addresstype": "tertiary",
+        "name": "Puppalaguda - Narsingi Road",
+        "display_name": "Puppalaguda - Narsingi Road, Srinagar Colony, Manikonda, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "road": "Puppalaguda - Narsingi Road",
+          "neighbourhood": "Srinagar Colony",
+          "suburb": "Manikonda",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4007134",
+          "17.4022638",
+          "78.3823877",
+          "78.3887078"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "hi tech city": {
+    "query": "q=hi+tech+city%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249139113,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 12896161101,
+        "lat": "17.4324633",
+        "lon": "78.3754773",
+        "category": "office",
+        "type": "company",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "office",
+        "name": "Facebook India",
+        "display_name": "Facebook India, Skyview 10, Hi Tech City Main Road, Madhapur, Ward 104 Kondapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500081, India",
+        "address": {
+          "office": "Facebook India",
+          "house_number": "Skyview 10",
+          "road": "Hi Tech City Main Road",
+          "suburb": "Madhapur",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500081",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4324133",
+          "17.4325133",
+          "78.3754273",
+          "78.3755273"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "manikonda": {
+    "query": "q=manikonda%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249370856,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2935018014,
+        "lat": "17.4037073",
+        "lon": "78.3766148",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467350293736171,
+        "addresstype": "suburb",
+        "name": "Manikonda",
+        "display_name": "Manikonda, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "suburb": "Manikonda",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3837073",
+          "17.4237073",
+          "78.3566148",
+          "78.3966148"
+        ]
+      },
+      {
+        "place_id": 248954884,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4462901596,
+        "lat": "17.4146380",
+        "lon": "78.3766586",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Manikonda",
+        "display_name": "Manikonda, Gandipet mandal, Ranga Reddy, Telangana, 500104, India",
+        "address": {
+          "neighbourhood": "Manikonda",
+          "suburb": "Manikonda",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500104",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4046380",
+          "17.4246380",
+          "78.3666586",
+          "78.3866586"
+        ]
+      },
+      {
+        "place_id": 248869742,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 226709026,
+        "lat": "17.3999951",
+        "lon": "78.3861689",
+        "category": "landuse",
+        "type": "residential",
+        "place_rank": 24,
+        "importance": 0.08005369878690773,
+        "addresstype": "residential",
+        "name": "Puppalaguda village",
+        "display_name": "Puppalaguda village, Manikonda, Ibrahim Bagh, Hyderabad, Gandipet mandal, Ranga Reddy, Telangana, 500089, India",
+        "address": {
+          "residential": "Puppalaguda village",
+          "suburb": "Manikonda",
+          "village": "Ibrahim Bagh",
+          "city": "Hyderabad",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500089",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3992098",
+          "17.4017260",
+          "78.3837745",
+          "78.3882478"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "bachupally": {
+    "query": "q=bachupally%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 247452544,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 9821936,
+        "lat": "17.5410548",
+        "lon": "78.3635484",
+        "category": "boundary",
+        "type": "administrative",
+        "place_rank": 12,
+        "importance": 0.2400461562523842,
+        "addresstype": "suburb",
+        "name": "Bachupally mandal",
+        "display_name": "Bachupally mandal, Medchal\u2013Malkajgiri, Telangana, India",
+        "address": {
+          "suburb": "Bachupally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5078322",
+          "17.5537120",
+          "78.3479730",
+          "78.3990953"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "kompally": {
+    "query": "q=kompally%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249140944,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4245803493,
+        "lat": "17.5447029",
+        "lon": "78.4918420",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 5.36987869077137e-05,
+        "addresstype": "highway",
+        "name": "kompally",
+        "display_name": "kompally, Nizamabad Road, Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, 500100, India",
+        "address": {
+          "highway": "kompally",
+          "road": "Nizamabad Road",
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500100",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5446529",
+          "17.5447529",
+          "78.4917920",
+          "78.4918920"
+        ]
+      },
+      {
+        "place_id": 419377397,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 741276934,
+        "lat": "17.5716746",
+        "lon": "78.5208434",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053387032120241054,
+        "addresstype": "secondary",
+        "name": "Kompally to Devaryamjal & Thumkunta Road",
+        "display_name": "Kompally to Devaryamjal & Thumkunta Road, Shamirpet mandal, Medchal mandal, Medchal\u2013Malkajgiri, Telangana, 500078, India",
+        "address": {
+          "road": "Kompally to Devaryamjal & Thumkunta Road",
+          "village": "Shamirpet mandal",
+          "county": "Medchal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500078",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5611836",
+          "17.5722586",
+          "78.4934584",
+          "78.5518384"
+        ]
+      },
+      {
+        "place_id": 249209009,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 435595487,
+        "lat": "17.5398444",
+        "lon": "78.5000154",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053387032120241054,
+        "addresstype": "secondary",
+        "name": "Bolarum to Kompally Road",
+        "display_name": "Bolarum to Kompally Road, Ward 133 Macha Bolarum, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, 500100, India",
+        "address": {
+          "road": "Bolarum to Kompally Road",
+          "suburb": "Ward 133 Macha Bolarum",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500100",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5367301",
+          "17.5425277",
+          "78.4925804",
+          "78.5072626"
+        ]
+      },
+      {
+        "place_id": 248966279,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1238757328,
+        "lat": "17.5354868",
+        "lon": "78.5096979",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053387032120241054,
+        "addresstype": "secondary",
+        "name": "Bolarum to Kompally Road",
+        "display_name": "Bolarum to Kompally Road, Brindavan Colony, Bolarum, Ward 133 Macha Bolarum, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500100, India",
+        "address": {
+          "road": "Bolarum to Kompally Road",
+          "neighbourhood": "Brindavan Colony",
+          "suburb": "Bolarum",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Alwal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500100",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5340124",
+          "17.5367301",
+          "78.5072626",
+          "78.5119654"
+        ]
+      },
+      {
+        "place_id": 421950495,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1534797336,
+        "lat": "17.5427235",
+        "lon": "78.4921134",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.053387032120241054,
+        "addresstype": "secondary",
+        "name": "Bolarum to Kompally Road",
+        "display_name": "Bolarum to Kompally Road, Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, 500100, India",
+        "address": {
+          "road": "Bolarum to Kompally Road",
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500100",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5425967",
+          "17.5428504",
+          "78.4917206",
+          "78.4925061"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "tellapur": {
+    "query": "q=tellapur%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248956839,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11993643075,
+        "lat": "17.4654913",
+        "lon": "78.2863481",
+        "category": "amenity",
+        "type": "childcare",
+        "place_rank": 30,
+        "importance": 4.172503242537602e-05,
+        "addresstype": "amenity",
+        "name": "Tellapur",
+        "display_name": "Tellapur, Aditya Eden Woods, Ramachandrapuram mandal, Sangareddy, Telangana, 500019, India",
+        "address": {
+          "amenity": "Tellapur",
+          "road": "Aditya Eden Woods",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500019",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4654413",
+          "17.4655413",
+          "78.2862981",
+          "78.2863981"
+        ]
+      },
+      {
+        "place_id": 249159636,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11974540551,
+        "lat": "17.4655169",
+        "lon": "78.2863511",
+        "category": "amenity",
+        "type": "childcare",
+        "place_rank": 30,
+        "importance": 4.172503242537602e-05,
+        "addresstype": "amenity",
+        "name": "Tellapur - (II)",
+        "display_name": "Tellapur - (II), Aditya Eden Woods, Ramachandrapuram mandal, Sangareddy, Telangana, 500019, India",
+        "address": {
+          "amenity": "Tellapur - (II)",
+          "road": "Aditya Eden Woods",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500019",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4654669",
+          "17.4655669",
+          "78.2863011",
+          "78.2864011"
+        ]
+      },
+      {
+        "place_id": 249117961,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 116239720,
+        "lat": "17.4503205",
+        "lon": "78.3009176",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "tertiary",
+        "name": "tellapur road",
+        "display_name": "tellapur road, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500107, India",
+        "address": {
+          "road": "tellapur road",
+          "suburb": "Ward 105 Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500107",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4462722",
+          "17.4562083",
+          "78.2969035",
+          "78.3067879"
+        ]
+      },
+      {
+        "place_id": 249291703,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 212415866,
+        "lat": "17.4745821",
+        "lon": "78.2991398",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "tertiary",
+        "name": "Nallagandla-Tellapur Road",
+        "display_name": "Nallagandla-Tellapur Road, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 500019, India",
+        "address": {
+          "road": "Nallagandla-Tellapur Road",
+          "suburb": "Ward 105 Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500019",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4714179",
+          "17.4774492",
+          "78.2914340",
+          "78.3069371"
+        ]
+      },
+      {
+        "place_id": 249103185,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 302181163,
+        "lat": "17.4533558",
+        "lon": "78.2905362",
+        "category": "highway",
+        "type": "tertiary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "tertiary",
+        "name": "Osman Nagar Road, Tellapur",
+        "display_name": "Osman Nagar Road, Tellapur, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 500107, India",
+        "address": {
+          "road": "Osman Nagar Road, Tellapur",
+          "suburb": "Ward 105 Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500107",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4449313",
+          "17.4617170",
+          "78.2896224",
+          "78.2917894"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "osman nagar": {
+    "query": "q=osman+nagar%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 251965057,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 5599981721,
+        "lat": "17.4418133",
+        "lon": "78.2782231",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.1467350293736171,
+        "addresstype": "village",
+        "name": "Osman Nagar",
+        "display_name": "Osman Nagar, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 500107, India",
+        "address": {
+          "village": "Osman Nagar",
+          "city": "Hyderabad",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500107",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4218133",
+          "17.4618133",
+          "78.2582231",
+          "78.2982231"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "tukkuguda": {
+    "query": "q=tukkuguda%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248810863,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4309199246,
+        "lat": "17.2090428",
+        "lon": "78.4767822",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.36591189903985394,
+        "addresstype": "village",
+        "name": "Tukkuguda",
+        "display_name": "Tukkuguda, Maheswaram mandal, Ranga Reddy, Telangana, 501510, India",
+        "address": {
+          "village": "Tukkuguda",
+          "county": "Maheswaram mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "501510",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.1890428",
+          "17.2290428",
+          "78.4567822",
+          "78.4967822"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "pragathi nagar": {
+    "query": "q=pragathi+nagar%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249031538,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1906537006,
+        "lat": "17.5200154",
+        "lon": "78.3968876",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467203654535744,
+        "addresstype": "suburb",
+        "name": "Pragathi Nagar",
+        "display_name": "Pragathi Nagar, Bachupally mandal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+        "address": {
+          "suburb": "Pragathi Nagar",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500090",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5000154",
+          "17.5400154",
+          "78.3768876",
+          "78.4168876"
+        ]
+      },
+      {
+        "place_id": 249292831,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 4524179565,
+        "lat": "17.3346560",
+        "lon": "78.6077549",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Pragathi Nagar",
+        "display_name": "Pragathi Nagar, Ward 12 Mansoorabad, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Ranga Reddy, Telangana, 501505, India",
+        "address": {
+          "neighbourhood": "Pragathi Nagar",
+          "suburb": "Ward 12 Mansoorabad",
+          "city_district": "Greater Hyderabad Municipal Corporation East Zone",
+          "city": "Hyderabad",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "501505",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3246560",
+          "17.3446560",
+          "78.5977549",
+          "78.6177549"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "gopanpally": {
+    "query": "q=gopanpally%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248901173,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 818847870,
+        "lat": "17.4378212",
+        "lon": "78.3165927",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Gopanpally - Wipro Road",
+        "display_name": "Gopanpally - Wipro Road, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500107, India",
+        "address": {
+          "road": "Gopanpally - Wipro Road",
+          "suburb": "Ward 105 Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500107",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4301399",
+          "17.4444850",
+          "78.3085007",
+          "78.3238908"
+        ]
+      },
+      {
+        "place_id": 255341254,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 692201686,
+        "lat": "17.4271306",
+        "lon": "78.3288940",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Gopanpally - Wipro Road",
+        "display_name": "Gopanpally - Wipro Road, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Gandipet mandal, Ranga Reddy, Telangana, 500107, India",
+        "address": {
+          "road": "Gopanpally - Wipro Road",
+          "suburb": "Ward 105 Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500107",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4266505",
+          "17.4279499",
+          "78.3276544",
+          "78.3303007"
+        ]
+      },
+      {
+        "place_id": 249082098,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 393308070,
+        "lat": "17.4269044",
+        "lon": "78.3344491",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Gopanpally - Wipro Road",
+        "display_name": "Gopanpally - Wipro Road, Gachibowli, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500032, India",
+        "address": {
+          "road": "Gopanpally - Wipro Road",
+          "suburb": "Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4267898",
+          "17.4269191",
+          "78.3332996",
+          "78.3355912"
+        ]
+      },
+      {
+        "place_id": 248936422,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 435128511,
+        "lat": "17.4256562",
+        "lon": "78.3402682",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Gopanpally - Wipro Road",
+        "display_name": "Gopanpally - Wipro Road, Nanakramguda, Gachibowli, Ward 105 Gachibowli, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500032, India",
+        "address": {
+          "road": "Gopanpally - Wipro Road",
+          "neighbourhood": "Nanakramguda",
+          "suburb": "Gachibowli",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4256369",
+          "17.4256813",
+          "78.3401629",
+          "78.3403723"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "financial district": {
+    "query": "q=financial+district%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249110275,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10724816503,
+        "lat": "17.4129831",
+        "lon": "78.3386350",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467203654535744,
+        "addresstype": "suburb",
+        "name": "Financial District",
+        "display_name": "Financial District, Gandipet mandal, Ranga Reddy, Telangana, 500008, India",
+        "address": {
+          "suburb": "Financial District",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500008",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3929831",
+          "17.4329831",
+          "78.3186350",
+          "78.3586350"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "gajulramaram": {
+    "query": "q=gajulramaram%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "hafeezpet": {
+    "query": "q=hafeezpet%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249094702,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2923247799,
+        "lat": "17.4834409",
+        "lon": "78.3611316",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.36640063663752165,
+        "addresstype": "neighbourhood",
+        "name": "Hafeezpet",
+        "display_name": "Hafeezpet, Ward 107 Madhapur, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500049, India",
+        "address": {
+          "neighbourhood": "Hafeezpet",
+          "suburb": "Ward 107 Madhapur",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500049",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4734409",
+          "17.4934409",
+          "78.3511316",
+          "78.3711316"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "beeramguda": {
+    "query": "q=beeramguda%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249237783,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 5605051925,
+        "lat": "17.5163573",
+        "lon": "78.3010473",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08004452811474781,
+        "addresstype": "neighbourhood",
+        "name": "Beeramguda",
+        "display_name": "Beeramguda, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+        "address": {
+          "neighbourhood": "Beeramguda",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5063573",
+          "17.5263573",
+          "78.2910473",
+          "78.3110473"
+        ]
+      },
+      {
+        "place_id": 249187643,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 3164250095,
+        "lat": "17.5091218",
+        "lon": "78.3004614",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Beeramguda Junction",
+        "display_name": "Beeramguda Junction, Ward 112 Ramachandrapuram, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+        "address": {
+          "neighbourhood": "Beeramguda Junction",
+          "suburb": "Ward 112 Ramachandrapuram",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4991218",
+          "17.5191218",
+          "78.2904614",
+          "78.3104614"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "nizampet": {
+    "query": "q=nizampet%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249017631,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1428934703,
+        "lat": "17.5153970",
+        "lon": "78.3817156",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.3920559394597916,
+        "addresstype": "suburb",
+        "name": "Nizampet",
+        "display_name": "Nizampet, Bachupally mandal, Medchal\u2013Malkajgiri, Telangana, 500090, India",
+        "address": {
+          "suburb": "Nizampet",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500090",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4953970",
+          "17.5353970",
+          "78.3617156",
+          "78.4017156"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "suchitra": {
+    "query": "q=suchitra%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 247602249,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 824841767,
+        "lat": "17.5022569",
+        "lon": "78.4837671",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Suchitra Road",
+        "display_name": "Suchitra Road, Kistamma Enclave, Alwal, Ward 134 Alwal, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Alwal mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+        "address": {
+          "road": "Suchitra Road",
+          "neighbourhood": "Kistamma Enclave",
+          "suburb": "Alwal",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Alwal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500009",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4989599",
+          "17.5058961",
+          "78.4768112",
+          "78.4905384"
+        ]
+      },
+      {
+        "place_id": 247544853,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1152348232,
+        "lat": "17.4991090",
+        "lon": "78.4768969",
+        "category": "highway",
+        "type": "secondary",
+        "place_rank": 26,
+        "importance": 0.05340169604028378,
+        "addresstype": "secondary",
+        "name": "Suchitra Road",
+        "display_name": "Suchitra Road, Ramaraju Nagar, Jeedimetla Village, Ward 132 Jeedimetla, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+        "address": {
+          "road": "Suchitra Road",
+          "neighbourhood": "Ramaraju Nagar",
+          "suburb": "Jeedimetla Village",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Quthbullapur mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500009",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4990907",
+          "17.4991273",
+          "78.4768516",
+          "78.4769421"
+        ]
+      },
+      {
+        "place_id": 252004287,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1392300168,
+        "lat": "17.5014975",
+        "lon": "78.4748005",
+        "category": "amenity",
+        "type": "school",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "amenity",
+        "name": "Suchitra Academy",
+        "display_name": "Suchitra Academy, 4-102, Quthubullapur Main Road, Vennalagadda, Jeedimetla Village, Ward 132 Jeedimetla, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500067, India",
+        "address": {
+          "amenity": "Suchitra Academy",
+          "house_number": "4-102",
+          "road": "Quthubullapur Main Road",
+          "neighbourhood": "Vennalagadda",
+          "suburb": "Jeedimetla Village",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Quthbullapur mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500067",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4999562",
+          "17.5028706",
+          "78.4736413",
+          "78.4768926"
+        ]
+      },
+      {
+        "place_id": 247594196,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 355956738,
+        "lat": "17.5012320",
+        "lon": "78.4737859",
+        "category": "leisure",
+        "type": "pitch",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "leisure",
+        "name": "Suchitra Badminton Academy",
+        "display_name": "Suchitra Badminton Academy, Quthubullapur Main Road, Vennalagadda, Jeedimetla Village, Ward 132 Jeedimetla, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+        "address": {
+          "leisure": "Suchitra Badminton Academy",
+          "road": "Quthubullapur Main Road",
+          "neighbourhood": "Vennalagadda",
+          "suburb": "Jeedimetla Village",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Quthbullapur mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500009",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5010039",
+          "17.5014600",
+          "78.4736914",
+          "78.4738805"
+        ]
+      },
+      {
+        "place_id": 247538017,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2710839011,
+        "lat": "17.4995311",
+        "lon": "78.4765646",
+        "category": "highway",
+        "type": "bus_stop",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "highway",
+        "name": "Suchitra Bus Stop",
+        "display_name": "Suchitra Bus Stop, Nizamabad Road, PET Bashirabad, Jeedimetla Village, Ward 132 Jeedimetla, Greater Hyderabad Municipal Corporation North Zone, Hyderabad, Quthbullapur mandal, Medchal\u2013Malkajgiri, Telangana, 500009, India",
+        "address": {
+          "highway": "Suchitra Bus Stop",
+          "road": "Nizamabad Road",
+          "neighbourhood": "PET Bashirabad",
+          "suburb": "Jeedimetla Village",
+          "city_district": "Greater Hyderabad Municipal Corporation North Zone",
+          "city": "Hyderabad",
+          "county": "Quthbullapur mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500009",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4994811",
+          "17.4995811",
+          "78.4765146",
+          "78.4766146"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "patancheruvu": {
+    "query": "q=patancheruvu%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 247549759,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 9766851,
+        "lat": "17.5457885",
+        "lon": "78.2222266",
+        "category": "boundary",
+        "type": "administrative",
+        "place_rank": 12,
+        "importance": 0.24003750133516438,
+        "addresstype": "county",
+        "name": "Patancheruvu mandal",
+        "display_name": "Patancheruvu mandal, Sangareddy, Telangana, India",
+        "address": {
+          "county": "Patancheruvu mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4634942",
+          "17.6280947",
+          "78.1371636",
+          "78.2925286"
+        ]
+      },
+      {
+        "place_id": 249085591,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 7848829,
+        "lat": "17.5317301",
+        "lon": "78.2641269",
+        "category": "boundary",
+        "type": "administrative",
+        "place_rank": 20,
+        "importance": 0.1334016960402838,
+        "addresstype": "suburb",
+        "name": "Ward 113 Patancheruvu",
+        "display_name": "Ward 113 Patancheruvu, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Patancheruvu mandal, Sangareddy, Telangana, 502319, India",
+        "address": {
+          "suburb": "Ward 113 Patancheruvu",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Patancheruvu mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502319",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5074168",
+          "17.5541499",
+          "78.2387067",
+          "78.2884456"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "bandlaguda jagir": {
+    "query": "q=bandlaguda+jagir%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 249335146,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7392859727,
+        "lat": "17.3506317",
+        "lon": "78.3907531",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.1467203654535744,
+        "addresstype": "village",
+        "name": "Bandlaguda Jagir",
+        "display_name": "Bandlaguda Jagir, Gandipet mandal, Ranga Reddy, Telangana, 500093, India",
+        "address": {
+          "village": "Bandlaguda Jagir",
+          "county": "Gandipet mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500093",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3306317",
+          "17.3706317",
+          "78.3707531",
+          "78.4107531"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "gandimaisamma": {
+    "query": "q=gandimaisamma%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 250190801,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 571350232,
+        "lat": "17.5750754",
+        "lon": "78.4235767",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467203654535744,
+        "addresstype": "suburb",
+        "name": "Gandimaisamma",
+        "display_name": "Gandimaisamma, Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, 500043, India",
+        "address": {
+          "suburb": "Gandimaisamma",
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500043",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5550754",
+          "17.5950754",
+          "78.4035767",
+          "78.4435767"
+        ]
+      },
+      {
+        "place_id": 249265600,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11961210032,
+        "lat": "17.5818537",
+        "lon": "78.4292132",
+        "category": "amenity",
+        "type": "childcare",
+        "place_rank": 30,
+        "importance": 3.750133516437045e-05,
+        "addresstype": "amenity",
+        "name": "Gandimaisamma",
+        "display_name": "Gandimaisamma, Medak Road, Gandimaisamma, Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, 500043, India",
+        "address": {
+          "amenity": "Gandimaisamma",
+          "road": "Medak Road",
+          "suburb": "Gandimaisamma",
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500043",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5818037",
+          "17.5819037",
+          "78.4291632",
+          "78.4292632"
+        ]
+      },
+      {
+        "place_id": 249510715,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "relation",
+        "osm_id": 9821561,
+        "lat": "17.5822625",
+        "lon": "78.4132273",
+        "category": "boundary",
+        "type": "administrative",
+        "place_rank": 12,
+        "importance": 0.24003750133516438,
+        "addresstype": "county",
+        "name": "Dundigal mandal",
+        "display_name": "Dundigal mandal, Medchal\u2013Malkajgiri, Telangana, India",
+        "address": {
+          "county": "Dundigal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5250147",
+          "17.6396170",
+          "78.3555030",
+          "78.5071103"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "5th phase kphb": {
+    "query": "q=5th+phase+kphb%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 246237440,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7178587089,
+        "lat": "17.4852110",
+        "lon": "78.3832410",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "KPHB Colony 9th Phase",
+        "display_name": "KPHB Colony 9th Phase, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500085, India",
+        "address": {
+          "neighbourhood": "KPHB Colony 9th Phase",
+          "suburb": "Ward 114 KPHB Colony",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Kukatpally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500085",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4752110",
+          "17.4952110",
+          "78.3732410",
+          "78.3932410"
+        ]
+      },
+      {
+        "place_id": 246251295,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2924193107,
+        "lat": "17.4819528",
+        "lon": "78.3918947",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Phase 5",
+        "display_name": "Phase 5, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500072, India",
+        "address": {
+          "neighbourhood": "Phase 5",
+          "suburb": "Ward 114 KPHB Colony",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Kukatpally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500072",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4719528",
+          "17.4919528",
+          "78.3818947",
+          "78.4018947"
+        ]
+      },
+      {
+        "place_id": 426834569,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "way",
+        "osm_id": 1552501301,
+        "lat": "17.4768763",
+        "lon": "78.3822520",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "KPHB Phase 13",
+        "display_name": "KPHB Phase 13, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, India",
+        "address": {
+          "neighbourhood": "KPHB Phase 13",
+          "suburb": "Ward 114 KPHB Colony",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Kukatpally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4734197",
+          "17.4808134",
+          "78.3783598",
+          "78.3856098"
+        ]
+      },
+      {
+        "place_id": 251687220,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2924193110,
+        "lat": "17.4883615",
+        "lon": "78.3847057",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Phase 9",
+        "display_name": "Phase 9, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500085, India",
+        "address": {
+          "neighbourhood": "Phase 9",
+          "suburb": "Ward 114 KPHB Colony",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Kukatpally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500085",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4783615",
+          "17.4983615",
+          "78.3747057",
+          "78.3947057"
+        ]
+      },
+      {
+        "place_id": 249416166,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2924193108,
+        "lat": "17.4872753",
+        "lon": "78.3894320",
+        "category": "place",
+        "type": "neighbourhood",
+        "place_rank": 24,
+        "importance": 0.08006836270695046,
+        "addresstype": "neighbourhood",
+        "name": "Phase 6",
+        "display_name": "Phase 6, Ward 114 KPHB Colony, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Kukatpally mandal, Medchal\u2013Malkajgiri, Telangana, 500085, India",
+        "address": {
+          "neighbourhood": "Phase 6",
+          "suburb": "Ward 114 KPHB Colony",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Kukatpally mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500085",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4772753",
+          "17.4972753",
+          "78.3794320",
+          "78.3994320"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "sainikpuri": {
+    "query": "q=sainikpuri%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248946449,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2924400682,
+        "lat": "17.4892154",
+        "lon": "78.5424889",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467350293736171,
+        "addresstype": "suburb",
+        "name": "Sainikpuri",
+        "display_name": "Sainikpuri, Ward 1 Kapra, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Kapra mandal, Medchal\u2013Malkajgiri, Telangana, 500094, India",
+        "address": {
+          "suburb": "Sainikpuri",
+          "city_district": "Greater Hyderabad Municipal Corporation East Zone",
+          "city": "Hyderabad",
+          "county": "Kapra mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500094",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4692154",
+          "17.5092154",
+          "78.5224889",
+          "78.5624889"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "appa junction": {
+    "query": "q=appa+junction%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "isnapur": {
+    "query": "q=isnapur%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 248933545,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 5605051990,
+        "lat": "17.5441251",
+        "lon": "78.1978941",
+        "category": "place",
+        "type": "village",
+        "place_rank": 19,
+        "importance": 0.14670416800183103,
+        "addresstype": "village",
+        "name": "Isnapur",
+        "display_name": "Isnapur, Patancheruvu mandal, Sangareddy, Telangana, 502307, India",
+        "address": {
+          "village": "Isnapur",
+          "county": "Patancheruvu mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502307",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5241251",
+          "17.5641251",
+          "78.1778941",
+          "78.2178941"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "p janardhan reddy nagar": {
+    "query": "q=p+janardhan+reddy+nagar%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 250228597,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 6651585139,
+        "lat": "17.4947961",
+        "lon": "78.3282759",
+        "category": "tourism",
+        "type": "artwork",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "tourism",
+        "name": "P Janardhan Reddy",
+        "display_name": "P Janardhan Reddy, Gangaram - Chandanagar Road - Mumbai highway, Sri Ram Nagar Colony, Ward 109 Hafeezpet, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+        "address": {
+          "tourism": "P Janardhan Reddy",
+          "road": "Gangaram - Chandanagar Road - Mumbai highway",
+          "neighbourhood": "Sri Ram Nagar Colony",
+          "suburb": "Ward 109 Hafeezpet",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500050",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4947461",
+          "17.4948461",
+          "78.3282259",
+          "78.3283259"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "lb nagar": {
+    "query": "q=lb+nagar%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 247437602,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 1323176691,
+        "lat": "17.3501617",
+        "lon": "78.5510938",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.3708703066864196,
+        "addresstype": "suburb",
+        "name": "LB Nagar",
+        "display_name": "LB Nagar, Ward 18 Lingojiguda, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Saroornagar mandal, Ranga Reddy, Telangana, 500074, India",
+        "address": {
+          "suburb": "LB Nagar",
+          "city_district": "Greater Hyderabad Municipal Corporation East Zone",
+          "city": "Hyderabad",
+          "county": "Saroornagar mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500074",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3301617",
+          "17.3701617",
+          "78.5310938",
+          "78.5710938"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "tellpur osmannagar": {
+    "query": "q=tellpur+osmannagar%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "serlingampally": {
+    "query": "q=serlingampally%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 246255417,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 11940098996,
+        "lat": "17.4795998",
+        "lon": "78.3208883",
+        "category": "amenity",
+        "type": "doctors",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "amenity",
+        "name": "Government Homoeo Dispenary, Serlingampally (NRHM)",
+        "display_name": "Government Homoeo Dispenary, Serlingampally (NRHM), Old Bombay Road, Anand Nagar, Lingampally, Ward 106 Serilingampally, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500019, India",
+        "address": {
+          "amenity": "Government Homoeo Dispenary, Serlingampally (NRHM)",
+          "road": "Old Bombay Road",
+          "neighbourhood": "Anand Nagar",
+          "suburb": "Lingampally",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500019",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4795498",
+          "17.4796498",
+          "78.3208383",
+          "78.3209383"
+        ]
+      },
+      {
+        "place_id": 246239466,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 10980705826,
+        "lat": "17.4883898",
+        "lon": "78.3265100",
+        "category": "amenity",
+        "type": "health_post",
+        "place_rank": 30,
+        "importance": 6.836270695043896e-05,
+        "addresstype": "amenity",
+        "name": "Madhuranagar, Serlingampally (Basthi Dawakhana)",
+        "display_name": "Madhuranagar, Serlingampally (Basthi Dawakhana), Lingampally-Huda Colony Road, Sivaji Nagar, Ward 110 Chandanagar, Greater Hyderabad Municipal Corporation West Zone, Hyderabad, Serilingampalle mandal, Ranga Reddy, Telangana, 500050, India",
+        "address": {
+          "amenity": "Madhuranagar, Serlingampally (Basthi Dawakhana)",
+          "road": "Lingampally-Huda Colony Road",
+          "neighbourhood": "Sivaji Nagar",
+          "suburb": "Ward 110 Chandanagar",
+          "city_district": "Greater Hyderabad Municipal Corporation West Zone",
+          "city": "Hyderabad",
+          "county": "Serilingampalle mandal",
+          "state_district": "Ranga Reddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500050",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4883398",
+          "17.4884398",
+          "78.3264600",
+          "78.3265600"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "bhel": {
+    "query": "q=bhel%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 250245207,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 12114475118,
+        "lat": "17.5021842",
+        "lon": "78.2821211",
+        "category": "railway",
+        "type": "stop",
+        "place_rank": 30,
+        "importance": 4.452811474779915e-05,
+        "addresstype": "railway",
+        "name": "BHEL",
+        "display_name": "BHEL, Brindavan Colony Road, Ramachandrapuram, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+        "address": {
+          "railway": "BHEL",
+          "road": "Brindavan Colony Road",
+          "village": "Ramachandrapuram",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5021342",
+          "17.5022342",
+          "78.2820711",
+          "78.2821711"
+        ]
+      },
+      {
+        "place_id": 250003824,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 6598045511,
+        "lat": "17.5022187",
+        "lon": "78.2823111",
+        "category": "railway",
+        "type": "halt",
+        "place_rank": 30,
+        "importance": 4.452811474779915e-05,
+        "addresstype": "railway",
+        "name": "BHEL",
+        "display_name": "BHEL, Brindavan Colony Road, Ramachandrapuram, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+        "address": {
+          "railway": "BHEL",
+          "road": "Brindavan Colony Road",
+          "village": "Ramachandrapuram",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.5021687",
+          "17.5022687",
+          "78.2822611",
+          "78.2823611"
+        ]
+      },
+      {
+        "place_id": 249101144,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2923222380,
+        "lat": "17.4911038",
+        "lon": "78.3055757",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.1467084283207446,
+        "addresstype": "suburb",
+        "name": "BHEL Township",
+        "display_name": "BHEL Township, Ramachandrapuram mandal, Sangareddy, Telangana, 502032, India",
+        "address": {
+          "suburb": "BHEL Township",
+          "county": "Ramachandrapuram mandal",
+          "state_district": "Sangareddy",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "502032",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.4711038",
+          "17.5111038",
+          "78.2855757",
+          "78.3255757"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "uppal": {
+    "query": "q=uppal%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [
+      {
+        "place_id": 250109117,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 2942958218,
+        "lat": "17.4025091",
+        "lon": "78.5612562",
+        "category": "place",
+        "type": "suburb",
+        "place_rank": 19,
+        "importance": 0.37694663196902717,
+        "addresstype": "suburb",
+        "name": "Uppal",
+        "display_name": "Uppal, Ward 7 Chilka Nagar, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+        "address": {
+          "suburb": "Uppal",
+          "city_district": "Greater Hyderabad Municipal Corporation East Zone",
+          "city": "Hyderabad",
+          "county": "Uppal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500039",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3825091",
+          "17.4225091",
+          "78.5412562",
+          "78.5812562"
+        ]
+      },
+      {
+        "place_id": 250034783,
+        "licence": "Data \u00a9 OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+        "osm_type": "node",
+        "osm_id": 7052069749,
+        "lat": "17.4001610",
+        "lon": "78.5601834",
+        "category": "railway",
+        "type": "station",
+        "place_rank": 30,
+        "importance": 0.21080589711721126,
+        "addresstype": "railway",
+        "name": "Uppal",
+        "display_name": "Uppal, Inner Ring Road, Saraswati Colony, Ward 10 Uppal, Greater Hyderabad Municipal Corporation East Zone, Hyderabad, Uppal mandal, Medchal\u2013Malkajgiri, Telangana, 500039, India",
+        "address": {
+          "railway": "Uppal",
+          "road": "Inner Ring Road",
+          "neighbourhood": "Saraswati Colony",
+          "suburb": "Ward 10 Uppal",
+          "city_district": "Greater Hyderabad Municipal Corporation East Zone",
+          "city": "Hyderabad",
+          "county": "Uppal mandal",
+          "state_district": "Medchal\u2013Malkajgiri",
+          "state": "Telangana",
+          "ISO3166-2-lvl4": "IN-TS",
+          "postcode": "500039",
+          "country": "India",
+          "country_code": "in"
+        },
+        "boundingbox": [
+          "17.3951610",
+          "17.4051610",
+          "78.5551834",
+          "78.5651834"
+        ]
+      }
+    ],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  },
+  "ameenpur village": {
+    "query": "q=ameenpur+village%2C+Telangana%2C+India&format=jsonv2&limit=5&addressdetails=1&countrycodes=in&viewbox=78.0%2C17.8%2C78.8%2C17.1&bounded=1",
+    "results": [],
+    "note": "One corrected metropolitan query for this revision; old query remains cached separately."
+  }
+}

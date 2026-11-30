@@ -1,0 +1,9 @@
+Step,Removed,Retained
+Sale listings only,1560,7927
+Residential apartments only,4287,3640
+Positive exact displayed asking price,347,3293
+Single explicitly labelled sq.ft area,3,3290
+Positive bedroom count,4,3286
+Available posting timestamp,53,3233
+Named source locality,0,3233
+Deduplicate source SPID,1,3232
